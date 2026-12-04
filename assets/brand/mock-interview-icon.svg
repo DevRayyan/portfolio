@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none" role="img" aria-label="Mock Interview">
+  <title>Mock Interview</title>
+  <rect width="64" height="64" rx="14" fill="#FFFFFF"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" fill="none" stroke="#111827" stroke-opacity="0.14" stroke-width="1.5"/>
+  <g transform="translate(9 6) scale(0.56)">
+  <defs><clipPath id="m3"><path d="M20 14 H66 Q74 14 74 22 V48 Q74 56 66 56 H42 L28 70 V56 H20 Q12 56 12 48 V22 Q12 14 20 14 Z"/></clipPath></defs>
+  <g clip-path="url(#m3)">
+    <rect x="0" y="0" width="90" height="26" fill="#E4DDFE"/>
+    <rect x="0" y="26" width="90" height="14" fill="#9B73F7"/>
+    <rect x="0" y="40" width="90" height="40" fill="#5B21B6"/>
+  </g>
+  <path d="M20 14 H66 Q74 14 74 22 V48 Q74 56 66 56 H42 L28 70 V56 H20 Q12 56 12 48 V22 Q12 14 20 14 Z" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round"/>
+  <circle cx="30" cy="35" r="3.6" fill="#FFFFFF"/>
+  <circle cx="43" cy="35" r="3.6" fill="#FFFFFF"/>
+  <circle cx="56" cy="35" r="3.6" fill="#FFFFFF"/>
+  <path d="M52 62 H72 Q80 62 80 70 V76 Q80 82 72 82 H70 L64 88 V82 H52 Q44 82 44 76 V70 Q44 62 52 62 Z" fill="#FFFFFF" stroke="#111827" stroke-width="5" stroke-linejoin="round"/>
+  </g>
+</svg>

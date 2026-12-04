@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 2 64 88" role="img" aria-label="Easy POS">
+  <defs><clipPath id="r"><path d="M16 28 H64 V83 L56 76 L48 83 L40 76 L32 83 L24 76 L16 83 Z"/></clipPath></defs>
+  <g clip-path="url(#r)">
+    <rect x="0" y="24" width="80" height="22" fill="#BFE0F7"/>
+    <rect x="0" y="46" width="80" height="17" fill="#3E97D6"/>
+    <rect x="0" y="63" width="80" height="26" fill="#005A9C"/>
+  </g>
+  <path d="M16 28 H64 V83 L56 76 L48 83 L40 76 L32 83 L24 76 L16 83 Z" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M23 9 L30 20" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M57 9 L50 20" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+</svg>

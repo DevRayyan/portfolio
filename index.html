@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rayyan Ali · Full-stack developer, Karachi</title>
+  <meta name="description" content="Rayyan Ali, full-stack developer in Karachi. Laravel, Lumen and Node APIs, React, Vue and Next.js front ends, MySQL and PostgreSQL, AI agents on WhatsApp. 40+ projects shipped since June 2023.">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rayyan Ali · Full-stack developer">
+  <meta property="og:description" content="POS systems, ERPs, SaaS products and AI agents, from the database to the screen.">
+  <meta property="og:site_name" content="Rayyan Ali">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/google-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__row">
+      <a class="nav__brand" href="#top" aria-label="Rayyan Ali, back to top">
+        <svg class="nav__mark" viewBox="0 0 32 32" aria-hidden="true"><rect x="1.5" y="1.5" width="29" height="29" rx="14.5" fill="#fff" stroke="currentColor" stroke-width="3"/><rect x="7" y="13.5" width="18" height="5" rx="2.5" fill="#1a73e8"/></svg>
+        Rayyan Ali
+      </a>
+      <nav class="nav__menu" id="menu" aria-label="Main">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--ink nav__cta" href="RayyanAli_Resumes.pdf" download>Download resume</a>
+      </nav>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="sr">Open menu</span><span class="nav__bars" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO: the network ================= -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <div class="hero__head">
+          <h1 class="hero__title">I build business software, from the database to the screen.</h1>
+          <div class="hero__side">
+            <p class="hero__lede">
+              Rayyan Ali, full-stack developer at Bharmal Systems in Karachi since June 2023.
+              40+ projects shipped, 10+ legacy PHP apps rebuilt in React and Laravel,
+              and Employee of the Year 2025. Open to full-time roles, on-site, hybrid or remote.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--ink" href="mailto:rayyanali.persona@gmail.com">Email me</a>
+              <a class="btn btn--line" href="RayyanAli_Resumes.pdf" download>Download resume</a>
+            </div>
+          </div>
+        </div>
+
+        <figure class="netmap" aria-labelledby="map-label">
+          <p class="sr" id="map-label">A metro-style map of my work: five lines for Interface, API, Data, AI and Ship, and ten projects as stations. Stations on several lines are interchanges.</p>
+          <div class="netmap__canvas" id="map"></div>
+          <div class="netmap__key" role="group" aria-label="Show one line">
+            <button class="line-btn" data-line="int" aria-pressed="false"><i style="--c:var(--l-int)"></i>Interface</button>
+            <button class="line-btn" data-line="api" aria-pressed="false"><i style="--c:var(--l-api)"></i>API</button>
+            <button class="line-btn" data-line="data" aria-pressed="false"><i style="--c:var(--l-data)"></i>Data</button>
+            <button class="line-btn" data-line="ai" aria-pressed="false"><i style="--c:var(--l-ai)"></i>AI and automation</button>
+            <button class="line-btn" data-line="ship" aria-pressed="false"><i style="--c:var(--l-ship)"></i>Ship</button>
+            <p class="netmap__hint" id="map-status" aria-live="polite">Pick a line to see which projects run on it.</p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS: the stations ================= -->
+    <section class="sec" id="projects" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <h2 id="projects-title" class="sec__title">Projects I shipped</h2>
+          <p class="sec__lede">My own SaaS products, client systems and open-source tools. Live links open the real thing.</p>
+        </div>
+
+        <ol class="stations">
+          <!-- Switchboard -->
+          <li class="station station--feature" id="st-switchboard" data-lines="ai int api data">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: AI, Interface, API, Data"><i class="r-ai"></i><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i></span>
+              <h3 class="station__name">Switchboard</h3>
+              <p class="station__kind">My SaaS · AI chat agents</p>
+            </div>
+            <div class="station__body">
+              <p>Companies train AI agents on their own content with RAG, then put them on their website and WhatsApp number. Every chat lands in one shared inbox; when the agent can't help, a person takes over. Agents capture leads, book appointments in the chat, and each company sees its own AI cost.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>Vue 3, Inertia</dd></div>
+                <div><dt class="r-api">API</dt><dd>Laravel 13, PHP 8.3</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL, embeddings</dd></div>
+                <div><dt class="r-ai">AI</dt><dd>Gemini, Groq, WhatsApp API</dd></div>
+              </dl>
+            </div>
+            <div class="station__shot" aria-hidden="true">
+              <div class="app">
+                <div class="app__bar"><img src="assets/brand/switchboard-logo-light.svg" alt="" width="104" height="24"><span>Inbox</span></div>
+                <div class="app__body">
+                  <div class="app__list">
+                    <div class="app__conv is-on"><img src="assets/icons/whatsapp-icon.svg" alt="" width="16" height="16"><b>Hamza Siddiqui</b><span>Kal 4 baje slot mil sakta hai?</span></div>
+                    <div class="app__conv"><i class="web"></i><b>Website visitor</b><span>Do you deliver to DHA?</span></div>
+                    <div class="app__conv"><img src="assets/icons/whatsapp-icon.svg" alt="" width="16" height="16"><b>Areeba Khan</b><span>Price list bhej dein</span></div>
+                  </div>
+                  <div class="app__thread" id="msgs"></div>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Easy POS -->
+          <li class="station station--feature station--flip" id="st-easypos" data-lines="int api data ship">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: Interface, API, Data, Ship"><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i><i class="r-ship"></i></span>
+              <h3 class="station__name">Easy POS</h3>
+              <p class="station__kind">My SaaS · Restaurant point of sale</p>
+            </div>
+            <div class="station__body">
+              <p>A multi-company point of sale that installs as a PWA or an Android and iOS app. It prints thermal receipts, limits staff by role and reports sales. Orders from the restaurant's own online store reach the counter within seconds, with a push notification.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>React, TypeScript, Vue 3, Tailwind</dd></div>
+                <div><dt class="r-api">API</dt><dd>Laravel 13</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL</dd></div>
+                <div><dt class="r-ship">Ship</dt><dd>PWA, Capacitor for Android and iOS</dd></div>
+              </dl>
+            </div>
+            <div class="station__shot" aria-hidden="true">
+              <div class="pos">
+                <div class="pos__menu">
+                  <div class="pos__cats"><span class="is-on">Burgers</span><span>Pizza</span><span>Wraps</span><span>Drinks</span></div>
+                  <div class="pos__items">
+                    <div><b>Zinger</b><span>Rs 650</span></div>
+                    <div class="is-picked"><b>Smash double</b><span>Rs 990</span></div>
+                    <div><b>Chicken tikka</b><span>Rs 720</span></div>
+                    <div><b>Beef classic</b><span>Rs 850</span></div>
+                    <div class="is-picked"><b>Loaded fries</b><span>Rs 480</span></div>
+                    <div><b>Jalapeño melt</b><span>Rs 890</span></div>
+                  </div>
+                </div>
+                <div class="pos__ticket">
+                  <p class="pos__table">Table 4 <span>Dine-in</span></p>
+                  <ul>
+                    <li><span>2 × Smash double</span><b>1,980</b></li>
+                    <li><span>1 × Loaded fries</span><b>480</b></li>
+                    <li><span>2 × Mint lemonade</span><b>560</b></li>
+                  </ul>
+                  <p class="pos__line"><span>GST 16%</span><b>483</b></p>
+                  <p class="pos__total"><span>Total</span><b>Rs 3,503</b></p>
+                  <span class="pos__charge">Charge and print</span>
+                </div>
+                <div class="pos__toast" id="pos-toast"><i></i><div><b>Online order #1042</b><span>2 × Zinger · delivery</span></div></div>
+              </div>
+            </div>
+          </li>
+
+          <!-- Marine ERP -->
+          <li class="station" id="st-erp" data-lines="int api data ship">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: Interface, API, Data, Ship"><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i><i class="r-ship"></i></span>
+              <h3 class="station__name">Marine safety ERP</h3>
+              <p class="station__kind">Client system · U.S. company</p>
+            </div>
+            <div class="station__body">
+              <p>Accounting and operations for a U.S. marine safety company, built from scratch: 70+ modules, 50+ staff users and 100,000+ records. It has an offline Electron desktop app with OCR, a mobile API with GPS attendance for field technicians, and a Selenium end-to-end test suite.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>React</dd></div>
+                <div><dt class="r-api">API</dt><dd>Lumen</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL, SQLite offline</dd></div>
+                <div><dt class="r-ship">Ship</dt><dd>Electron desktop app</dd></div>
+              </dl>
+            </div>
+          </li>
+
+          <!-- FlowSend -->
+          <li class="station" id="st-flowsend" data-lines="int api data ship">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: Interface, API, Data, Ship"><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i><i class="r-ship"></i></span>
+              <h3 class="station__name">FlowSend</h3>
+              <p class="station__kind">My SaaS · Email outreach</p>
+            </div>
+            <div class="station__body">
+              <p>Sales teams import leads from CSV or Excel, validate the addresses, write templates with merge variables, and send scheduled campaigns through several SMTP accounts. Bounces sync back, and every campaign gets a PDF report.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>React, Tailwind, Ant Design</dd></div>
+                <div><dt class="r-api">API</dt><dd>Lumen, PHPMailer</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL</dd></div>
+                <div><dt class="r-ship">Ship</dt><dd>Cron jobs on Linux</dd></div>
+              </dl>
+              <a class="link" href="https://flowsend.corevistamedia.com" target="_blank" rel="noopener">Open FlowSend</a>
+            </div>
+          </li>
+
+          <!-- Task Manager -->
+          <li class="station" id="st-tasks" data-lines="ai int api data">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: AI, Interface, API, Data"><i class="r-ai"></i><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i></span>
+              <h3 class="station__name">Task Manager</h3>
+              <p class="station__kind">My SaaS · Projects and time</p>
+            </div>
+            <div class="station__body">
+              <p>Projects, tasks and time tracking, with a live chat on every task. Staff describe their day in plain words and an assistant fills in the timesheet; managers export task and time reports as PDF or Excel.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>React, Tailwind</dd></div>
+                <div><dt class="r-api">API</dt><dd>Lumen, Pusher</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL</dd></div>
+                <div><dt class="r-ai">AI</dt><dd>Timesheet assistant</dd></div>
+              </dl>
+              <a class="link" href="https://tms.corevistamedia.com" target="_blank" rel="noopener">Open Task Manager</a>
+            </div>
+          </li>
+
+          <!-- Whisper -->
+          <li class="station" id="st-whisper" data-lines="ai int api data">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: AI, Interface, API, Data"><i class="r-ai"></i><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i></span>
+              <h3 class="station__name">Whisper</h3>
+              <p class="station__kind">My SaaS · Interview copilot</p>
+            </div>
+            <div class="station__body">
+              <p>It hears the interviewer's question through speech-to-text and writes a short answer from your own resume in a few seconds.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>React</dd></div>
+                <div><dt class="r-api">API</dt><dd>Laravel</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL</dd></div>
+                <div><dt class="r-ai">AI</dt><dd>Groq Whisper and LLM</dd></div>
+              </dl>
+              <div class="links">
+                <a class="link" href="https://whisper.corevistamedia.com" target="_blank" rel="noopener">Open Whisper</a>
+                <a class="link" href="https://github.com/DevRayyan/whisper-interview-copilot" target="_blank" rel="noopener">Read the code</a>
+              </div>
+            </div>
+          </li>
+
+          <!-- Legacy rebuilds -->
+          <li class="station" id="st-legacy" data-lines="int api data">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: Interface, API, Data"><i class="r-int"></i><i class="r-api"></i><i class="r-data"></i></span>
+              <h3 class="station__name">Legacy PHP rebuilds</h3>
+              <p class="station__kind">Client systems · Bharmal Systems</p>
+            </div>
+            <div class="station__body">
+              <p>10+ old PHP and jQuery applications moved to React and Laravel, with their data and their users, while the businesses kept running on them.</p>
+              <dl class="stack">
+                <div><dt class="r-int">Interface</dt><dd>jQuery to React</dd></div>
+                <div><dt class="r-api">API</dt><dd>PHP to Laravel</dd></div>
+                <div><dt class="r-data">Data</dt><dd>MySQL migrations</dd></div>
+              </dl>
+            </div>
+          </li>
+
+          <!-- Client websites -->
+          <li class="station" id="st-sites" data-lines="int api">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: Interface, API"><i class="r-int"></i><i class="r-api"></i></span>
+              <h3 class="station__name">Client websites</h3>
+              <p class="station__kind">Pakistan, U.S. and Canada</p>
+            </div>
+            <div class="station__body">
+              <ul class="sublist">
+                <li><a href="https://www.markthememoryfilm.com" target="_blank" rel="noopener"><b>Mark The Memory</b><span>Film website with a Three.js scene and an admin that edits every page's SEO. Laravel, React 19.</span></a></li>
+                <li><a href="https://corevistamedia.com" target="_blank" rel="noopener"><b>CoreVistaMedia</b><span>Software house website with ten service pages and GSAP motion. Laravel, Vue 3.</span></a></li>
+                <li><div><b>Genuine Air Xperts</b><span>HVAC company site in Pennsylvania, plus a private pricing estimator for staff.</span></div></li>
+                <li><div><b>L&amp;B Industrial Restoration</b><span>Northern Ontario firm; every page edits from an admin console that installs as a PWA. React 19, PHP.</span></div></li>
+              </ul>
+            </div>
+          </li>
+
+          <!-- Open source -->
+          <li class="station" id="st-oss" data-lines="ai int">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Lines: AI, Interface"><i class="r-ai"></i><i class="r-int"></i></span>
+              <h3 class="station__name">Open-source tools</h3>
+              <p class="station__kind">GitHub · run in the browser</p>
+            </div>
+            <div class="station__body">
+              <ul class="sublist">
+                <li><a href="https://devrayyan.github.io/freelancer-invoice-generator/" target="_blank" rel="noopener"><b>freelancer-invoice-generator</b><span>Invoices with live preview and PDF export; an assistant fills them in from chat, in English or Roman Urdu.</span></a></li>
+                <li><a href="https://devrayyan.github.io/mock-interview-chat/" target="_blank" rel="noopener"><b>mock-interview-chat</b><span>Practise an interview with an AI interviewer, by typing or by voice, with feedback after each answer. 5 stars.</span></a></li>
+                <li><a href="https://devrayyan.github.io/ATS-checker/" target="_blank" rel="noopener"><b>ATS-checker</b><span>Scores a resume against a job description and rewrites weak bullet points. 5 stars.</span></a></li>
+              </ul>
+              <a class="link" href="https://github.com/DevRayyan" target="_blank" rel="noopener">See all repositories on GitHub</a>
+            </div>
+          </li>
+
+          <!-- WhatsApp automations -->
+          <li class="station" id="st-wa" data-lines="ai">
+            <div class="station__sign">
+              <span class="roundels" aria-label="Line: AI"><i class="r-ai"></i></span>
+              <h3 class="station__name">WhatsApp AI assistant</h3>
+              <p class="station__kind">Client automations</p>
+            </div>
+            <div class="station__body">
+              <p>A WhatsApp assistant that answers customer questions for 10+ clients, and a workflow that reads insurance and customer emails over IMAP and sorts them with AI.</p>
+              <dl class="stack">
+                <div><dt class="r-ai">AI</dt><dd>n8n, WhatsApp Business API, Evolution API</dd></div>
+              </dl>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS: the lines ================= -->
+    <section class="sec" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <h2 id="skills-title" class="sec__title">Skills, line by line</h2>
+          <p class="sec__lede">Pick a skill to see the projects that use it.</p>
+        </div>
+
+        <div class="lines" id="lines">
+          <div class="line" style="--c:var(--l-int)">
+            <h3 class="line__name"><i></i>Interface</h3>
+            <div class="line__stops">
+              <button class="stop" data-skill="React"><img src="assets/icons/react.svg" alt="" width="22" height="20">React</button>
+              <button class="stop" data-skill="Next.js"><img src="assets/icons/nextjs-icon.svg" alt="" width="22" height="22">Next.js</button>
+              <button class="stop" data-skill="Vue 3"><img src="assets/icons/vue.svg" alt="" width="22" height="19">Vue 3</button>
+              <button class="stop" data-skill="TypeScript"><img src="assets/icons/typescript-icon.svg" alt="" width="22" height="22">TypeScript</button>
+              <button class="stop" data-skill="JavaScript"><img src="assets/icons/javascript.svg" alt="" width="22" height="22">JavaScript</button>
+              <button class="stop" data-skill="jQuery"><img src="assets/icons/si-jquery.svg" alt="" width="22" height="22">jQuery</button>
+              <button class="stop" data-skill="HTML and CSS"><img src="assets/icons/html-5.svg" alt="" width="16" height="22">HTML and CSS</button>
+              <button class="stop" data-skill="Tailwind CSS"><img src="assets/icons/tailwindcss-icon.svg" alt="" width="24" height="14">Tailwind CSS</button>
+            </div>
+          </div>
+          <div class="line" style="--c:var(--l-api)">
+            <h3 class="line__name"><i></i>API</h3>
+            <div class="line__stops">
+              <button class="stop" data-skill="Laravel"><img src="assets/icons/laravel.svg" alt="" width="21" height="22">Laravel</button>
+              <button class="stop" data-skill="Lumen"><img src="assets/icons/laravel.svg" alt="" width="21" height="22">Lumen</button>
+              <button class="stop" data-skill="PHP"><img src="assets/icons/php.svg" alt="" width="30" height="16">PHP</button>
+              <button class="stop" data-skill="Node.js"><img src="assets/icons/nodejs-icon.svg" alt="" width="19" height="22">Node.js</button>
+              <button class="stop" data-skill="Express"><img src="assets/icons/express.svg" alt="" width="36" height="11">Express</button>
+            </div>
+          </div>
+          <div class="line" style="--c:var(--l-data)">
+            <h3 class="line__name"><i></i>Data</h3>
+            <div class="line__stops">
+              <button class="stop" data-skill="MySQL"><img src="assets/icons/mysql-icon.svg" alt="" width="22" height="21">MySQL</button>
+              <button class="stop" data-skill="PostgreSQL"><img src="assets/icons/postgresql.svg" alt="" width="21" height="22">PostgreSQL</button>
+              <button class="stop" data-skill="MongoDB"><img src="assets/icons/mongodb-icon.svg" alt="" width="11" height="22">MongoDB</button>
+              <button class="stop" data-skill="SQLite"><img src="assets/icons/sqlite.svg" alt="" width="36" height="16">SQLite</button>
+            </div>
+          </div>
+          <div class="line" style="--c:var(--l-ai)">
+            <h3 class="line__name"><i></i>AI and automation</h3>
+            <div class="line__stops">
+              <button class="stop" data-skill="LLMs and RAG"><img src="assets/icons/google-gemini-icon.svg" alt="" width="22" height="22">LLMs and RAG</button>
+              <button class="stop" data-skill="n8n"><img src="assets/icons/n8n-icon.svg" alt="" width="34" height="18">n8n</button>
+              <button class="stop" data-skill="WhatsApp API"><img src="assets/icons/whatsapp-icon.svg" alt="" width="22" height="22">WhatsApp API</button>
+            </div>
+          </div>
+          <div class="line" style="--c:var(--l-ship)">
+            <h3 class="line__name"><i></i>Ship</h3>
+            <div class="line__stops">
+              <button class="stop" data-skill="Docker"><img src="assets/icons/docker-icon.svg" alt="" width="26" height="19">Docker</button>
+              <button class="stop" data-skill="AWS"><img src="assets/icons/aws.svg" alt="" width="30" height="18">AWS</button>
+              <button class="stop" data-skill="CI/CD"><img src="assets/icons/github-actions.svg" alt="" width="22" height="22">CI/CD</button>
+              <button class="stop" data-skill="Electron"><img src="assets/icons/electron.svg" alt="" width="20" height="22">Electron</button>
+              <button class="stop" data-skill="Capacitor"><img src="assets/icons/capacitorjs-icon.svg" alt="" width="22" height="22">Capacitor</button>
+            </div>
+          </div>
+        </div>
+        <p class="skill-out" id="skill-out" aria-live="polite">No skill picked yet.</p>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE: one line through time ================= -->
+    <section class="sec" id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="sec__head">
+          <h2 id="exp-title" class="sec__title">Experience and education</h2>
+          <p class="sec__lede">Full-stack web developer at Bharmal Systems, June 2023 to now.</p>
+        </div>
+
+        <ol class="timeline">
+          <li><span class="tl__year">2020</span><b>Matriculation, Computer Science</b><span>The Educators</span></li>
+          <li><span class="tl__year">2022</span><b>Intermediate, Pre-Engineering</b><span>DJ Science College</span></li>
+          <li><span class="tl__year">2022</span><b>Diploma in Full Stack Web Development</b><span>Aptech, Highest Grade Award</span></li>
+          <li class="is-major"><span class="tl__year">Jun 2023</span><b>Full-stack web developer</b><span>Bharmal Systems, Karachi</span></li>
+          <li class="is-major"><span class="tl__year">2025</span><b>Employee of the Year</b><span>Bharmal Systems</span></li>
+          <li><span class="tl__year">2026</span><b>BS Software Engineering</b><span>Iqra University</span></li>
+        </ol>
+
+        <div class="role">
+          <h3 class="role__title">What I do at Bharmal Systems</h3>
+          <ul class="role__points">
+            <li>Design the schema, the API and the front end of client projects, alone or leading a small team. 40+ projects so far.</li>
+            <li>Rebuilt 10+ legacy PHP applications in React and Laravel, so they run faster, break less and are easier to change.</li>
+            <li>Built a 70-module accounting and operations system from scratch for a U.S.-based marine safety company.</li>
+            <li>Named Employee of the Year 2025 for technical leadership and delivery.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title" class="contact__title">Hiring a full-stack developer? Email me.</h2>
+        <div class="contact__mail">
+          <a class="contact__email" href="mailto:rayyanali.persona@gmail.com">rayyanali.persona@gmail.com</a>
+          <button class="btn btn--line-light" type="button" id="copy-email" data-email="rayyanali.persona@gmail.com">Copy email address</button>
+        </div>
+        <ul class="contact__links">
+          <li><a href="RayyanAli_Resumes.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0 4.5-4.5M12 15l-4.5-4.5M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Download resume</a></li>
+          <li><a href="https://www.linkedin.com/in/rayyan-ali-48385b244/" target="_blank" rel="noopener"><img src="assets/icons/linkedin-icon.svg" alt="" width="20" height="20">LinkedIn</a></li>
+          <li><a href="https://github.com/DevRayyan" target="_blank" rel="noopener"><img class="inv" src="assets/icons/github-icon.svg" alt="" width="20" height="20">GitHub</a></li>
+          <li><a href="https://wa.me/923700120814" target="_blank" rel="noopener"><img src="assets/icons/whatsapp-icon.svg" alt="" width="20" height="20">WhatsApp</a></li>
+          <li><a href="tel:+923700120814"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.3 4.2-2 1.4a11 11 0 0 0 6.4 6.4l1.4-2 4.2 1.3v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>+92 370 0120814</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <p>© 2026 Rayyan Ali · Karachi, Pakistan</p>
+      <p>Tech logos: SVG Logos and Simple Icons (CC0).</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

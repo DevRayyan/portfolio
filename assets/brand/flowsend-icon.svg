@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none" role="img" aria-label="FlowSend">
+  <title>FlowSend</title>
+  <rect width="64" height="64" rx="16" fill="#FFFFFF"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#111827" stroke-opacity="0.12" stroke-width="1.5"/>
+  <g transform="translate(9.1 6.5) scale(0.56)">
+  <defs><clipPath id="fl1i"><path d="M14 54 L68 31 L51 82 L41 63 Z"/></clipPath></defs>
+  <g clip-path="url(#fl1i)">
+    <rect x="0" y="26" width="90" height="22" fill="#FFC2D3"/>
+    <rect x="0" y="48" width="90" height="16" fill="#E60049"/>
+    <rect x="0" y="64" width="90" height="26" fill="#9F0033"/>
+  </g>
+  <path d="M14 54 L68 31 L51 82 L41 63 Z" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M23 9 L30 20" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M57 9 L50 20" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

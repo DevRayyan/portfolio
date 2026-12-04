@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none" role="img" aria-label="Task Manager">
+  <title>Task Manager</title>
+  <rect width="64" height="64" rx="16" fill="#FFFFFF"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="15.25" fill="none" stroke="#111827" stroke-opacity="0.12" stroke-width="1.5"/>
+  <g transform="translate(9.5 5.1) scale(0.56)">
+  <defs><clipPath id="tm1i"><path d="M40 31 A25 25 0 1 1 39.99 31 Z"/></clipPath></defs>
+  <g clip-path="url(#tm1i)">
+    <rect x="0" y="27" width="90" height="18" fill="#D6E0F5"/>
+    <rect x="0" y="45" width="90" height="18" fill="#3B66C4"/>
+    <rect x="0" y="63" width="90" height="27" fill="#1E3A8A"/>
+  </g>
+  <path d="M40 31 A25 25 0 1 1 39.99 31 Z" fill="none" stroke="#111827" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M29 58 L38 67 L53 50" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M40 29 V20" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M31 15 H49" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M59 35 L66 28" stroke="#111827" stroke-width="5" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>
